@@ -3,7 +3,6 @@
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import {
-  Globe,
   ArrowRight,
   Shield,
   BarChart3,
@@ -106,9 +105,7 @@ export default function LandingPage() {
       >
         <div className={styles.navContent}>
           <Link href="/" className={styles.logo}>
-            <span className={styles.logoIcon}>
-              <Globe size={22} />
-            </span>
+            <img src="/expoready.png" alt="Expoready Logo" className={styles.logoImg} />
             Expoready
           </Link>
 
@@ -362,9 +359,7 @@ export default function LandingPage() {
         <div className={styles.footerContent}>
           <div>
             <div className={styles.footerLogo}>
-              <span className={styles.footerLogoIcon}>
-                <Globe size={18} />
-              </span>
+              <img src="/expoready.png" alt="Expoready Logo" className={styles.footerLogoImg} />
               Expoready
             </div>
             <p className={styles.footerDescription}>

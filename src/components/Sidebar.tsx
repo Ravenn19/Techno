@@ -9,7 +9,6 @@ import {
   FileText,
   Settings,
   ClipboardList,
-  Globe,
   LogOut,
 } from "lucide-react";
 import { getSession, getInitials, logout } from "@/lib/auth";
@@ -41,9 +40,7 @@ export default function Sidebar() {
   return (
     <aside className="app-sidebar">
       <div className="sidebar-logo">
-        <span className="sidebar-logo-icon">
-          <Globe size={20} />
-        </span>
+        <img src="/expoready.png" alt="Expoready Logo" className="sidebar-logo-img" />
         Expoready
       </div>
 

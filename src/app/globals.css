@@ -328,15 +328,11 @@ ul, ol {
   margin-bottom: 40px;
 }
 
-.sidebar-logo-icon {
+.sidebar-logo-img {
   width: 40px;
   height: 40px;
-  background: var(--gradient-primary);
+  object-fit: contain;
   border-radius: var(--radius-md);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: white;
 }
 
 .sidebar-menu {
