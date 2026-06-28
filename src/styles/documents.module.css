@@ -1,0 +1,234 @@
+/* ===== DOCUMENTS PAGE ===== */
+
+.documentsPage {
+  min-height: 100vh;
+  background: var(--bg-main);
+  padding-bottom: calc(var(--bottom-nav-height) + 24px);
+}
+
+.docHeader {
+  background: var(--gradient-primary);
+  padding: 20px 24px 48px;
+  border-radius: 0 0 32px 32px;
+}
+
+.docHeaderTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.docHeaderTitle {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-white);
+}
+
+.docHeaderBtn {
+  width: 40px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-white);
+  transition: all var(--transition-fast);
+}
+
+.docHeaderBtn:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* Stats bar */
+.docStats {
+  display: flex;
+  gap: 16px;
+}
+
+.docStat {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+  text-align: center;
+  backdrop-filter: blur(10px);
+}
+
+.docStatValue {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--text-white);
+}
+
+.docStatLabel {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.7);
+  margin-top: 2px;
+}
+
+/* Body */
+.docBody {
+  max-width: 700px;
+  margin: -24px auto 0;
+  padding: 0 24px;
+  position: relative;
+  z-index: 3;
+}
+
+/* Tabs */
+.docTabs {
+  display: flex;
+  gap: 8px;
+  background: var(--bg-white);
+  border-radius: var(--radius-lg);
+  padding: 6px;
+  box-shadow: var(--shadow-md);
+  margin-bottom: 24px;
+}
+
+.docTab {
+  flex: 1;
+  padding: 12px 16px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  border-radius: var(--radius-md);
+  transition: all var(--transition-base);
+}
+
+.docTab.active {
+  background: var(--gradient-primary);
+  color: var(--text-white);
+  box-shadow: var(--shadow-blue);
+}
+
+.docTab:hover:not(.active) {
+  color: var(--primary);
+  background: var(--primary-50);
+}
+
+/* Checklist */
+.docSection {
+  margin-bottom: 24px;
+}
+
+.docSectionTitle {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.docSectionBadge {
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+  font-size: 12px;
+  font-weight: 600;
+  background: var(--primary-50);
+  color: var(--primary);
+}
+
+.docList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.docItem {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px;
+  background: var(--bg-white);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-light);
+  transition: all var(--transition-base);
+  cursor: pointer;
+}
+
+.docItem:hover {
+  box-shadow: var(--shadow-card);
+  border-color: var(--primary-lighter);
+}
+
+.docItem.completed {
+  opacity: 0.7;
+}
+
+.docCheckbox {
+  width: 24px;
+  height: 24px;
+  border: 2px solid var(--border);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: all var(--transition-fast);
+  color: transparent;
+}
+
+.docItem.completed .docCheckbox {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: white;
+}
+
+.docItemInfo {
+  flex: 1;
+}
+
+.docItemTitle {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.docItem.completed .docItemTitle {
+  text-decoration: line-through;
+  color: var(--text-tertiary);
+}
+
+.docItemMeta {
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-top: 2px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.docItemIcon {
+  color: var(--text-tertiary);
+  flex-shrink: 0;
+}
+
+.docItemStatus {
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  font-size: 11px;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.statusRequired {
+  background: #FFEBEE;
+  color: var(--error);
+}
+
+.statusOptional {
+  background: #FFF3E0;
+  color: var(--warning);
+}
+
+.statusDone {
+  background: #E8F5E9;
+  color: var(--success);
+}

@@ -1,0 +1,310 @@
+/* ===== SETTINGS PAGE ===== */
+
+.settingsPage {
+  min-height: 100vh;
+  background: var(--bg-main);
+  padding-bottom: calc(var(--bottom-nav-height) + 24px);
+}
+
+.settingsHeader {
+  background: var(--gradient-primary);
+  padding: 20px 24px 60px;
+  border-radius: 0 0 32px 32px;
+  text-align: center;
+}
+
+.settingsHeaderTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.settingsTitle {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-white);
+}
+
+.settingsBackBtn {
+  width: 40px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-white);
+  transition: all var(--transition-fast);
+}
+
+.settingsBackBtn:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* Profile Section */
+.profileSection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.profileAvatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  border: 3px solid rgba(255, 255, 255, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-white);
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.profileName {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-white);
+}
+
+.profileEmail {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.7);
+  margin-top: 4px;
+}
+
+/* Settings Body */
+.settingsBody {
+  max-width: 700px;
+  margin: -32px auto 0;
+  padding: 0 24px;
+  position: relative;
+  z-index: 3;
+}
+
+.settingsCard {
+  background: var(--bg-white);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  margin-bottom: 16px;
+}
+
+.settingsCardTitle {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-tertiary);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 16px 20px 8px;
+}
+
+.settingsItem {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 20px;
+  transition: all var(--transition-fast);
+  cursor: pointer;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.settingsItem:last-child {
+  border-bottom: none;
+}
+
+.settingsItem:hover {
+  background: var(--surface-hover);
+}
+
+.settingsItemIcon {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.iconBlue { background: var(--primary-50); color: var(--primary); }
+.iconGreen { background: #E8F5E9; color: #43A047; }
+.iconOrange { background: #FFF3E0; color: #FB8C00; }
+.iconPurple { background: #F3E5F5; color: #8E24AA; }
+.iconRed { background: #FFEBEE; color: #E53935; }
+.iconTeal { background: #E0F2F1; color: #00897B; }
+
+.settingsItemText {
+  flex: 1;
+}
+
+.settingsItemLabel {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.settingsItemSub {
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin-top: 2px;
+}
+
+.settingsItemArrow {
+  color: var(--text-tertiary);
+  flex-shrink: 0;
+}
+
+/* Toggle */
+.settingsToggle {
+  width: 48px;
+  height: 28px;
+  background: var(--border);
+  border-radius: 14px;
+  position: relative;
+  cursor: pointer;
+  transition: background var(--transition-fast);
+  flex-shrink: 0;
+}
+
+.settingsToggle.active {
+  background: var(--primary);
+}
+
+.settingsToggle::after {
+  content: '';
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 22px;
+  height: 22px;
+  background: white;
+  border-radius: 50%;
+  transition: transform var(--transition-fast);
+  box-shadow: var(--shadow-sm);
+}
+
+.settingsToggle.active::after {
+  transform: translateX(20px);
+}
+
+/* Logout */
+.logoutBtn {
+  width: 100%;
+  padding: 16px;
+  background: var(--bg-white);
+  border-radius: var(--radius-xl);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--error);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  box-shadow: var(--shadow-md);
+  transition: all var(--transition-base);
+  margin-top: 8px;
+}
+
+.logoutBtn:hover {
+  background: #FFEBEE;
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+/* Logout Modal */
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 200;
+  padding: 24px;
+  animation: fadeIn 0.2s ease;
+}
+
+.modalCard {
+  background: var(--bg-white);
+  border-radius: var(--radius-xl);
+  padding: 32px;
+  max-width: 380px;
+  width: 100%;
+  text-align: center;
+  box-shadow: var(--shadow-xl);
+  animation: fadeInUp 0.3s ease;
+}
+
+.modalIcon {
+  width: 64px;
+  height: 64px;
+  background: #FFEBEE;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  color: var(--error);
+}
+
+.modalTitle {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.modalText {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-bottom: 28px;
+  line-height: 1.6;
+}
+
+.modalActions {
+  display: flex;
+  gap: 12px;
+}
+
+.modalCancelBtn {
+  flex: 1;
+  padding: 14px;
+  background: var(--bg-main);
+  border-radius: var(--radius-md);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  transition: all var(--transition-fast);
+}
+
+.modalCancelBtn:hover {
+  background: var(--border);
+}
+
+.modalLogoutBtn {
+  flex: 1;
+  padding: 14px;
+  background: var(--error);
+  border-radius: var(--radius-md);
+  font-size: 15px;
+  font-weight: 600;
+  color: white;
+  transition: all var(--transition-fast);
+}
+
+.modalLogoutBtn:hover {
+  opacity: 0.9;
+}
+
+/* App version */
+.appVersion {
+  text-align: center;
+  padding: 24px;
+  font-size: 13px;
+  color: var(--text-tertiary);
+}
